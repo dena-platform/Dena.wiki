@@ -20,8 +20,7 @@ Headers:
 Authorization: {user token after login in Dena platform}  
 Content-Type : application/json
 
-Body:   
-{JSON}
+Body: {JSON}
 
 ***Example:***
 
@@ -72,8 +71,7 @@ URL: /v1/< application-id >/users/login
 Headers:  
 Content-Type:application/json
 
-Body:  
-{JSON}
+Body: {JSON}
 
 ***Example:***
 
@@ -118,8 +116,7 @@ Headers:
 Authorization: {user token after login in Dena platform} 
 Content-Type:application/json
 
-Body:  
-{JSON}
+Body: {JSON}
 
 ***Example:***
 
