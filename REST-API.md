@@ -249,7 +249,7 @@ Create new object in Dena data store.
 Return: Created object(s) count. 
 
 Method: POST  
-URL: /v1/< application-id >/<table-name>/?loadRelation=false 
+URL: /v1/< application-id >/< table-name >/?loadRelation=false 
 
 
 Headers:  
