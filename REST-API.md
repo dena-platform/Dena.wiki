@@ -717,8 +717,8 @@ Remove all relation between parent and child.
 
 Return: Number of deleted object counts.
 
-Method: DELETE
-URL: /v1/< application-id >/<parent-type-name>/<parent-object-id>/relation/<child-type-name>
+Method: DELETE  
+URL: /v1/< application-id >/< parent-type-name >/< parent-object-id >/relation/< child-type-name >
 
 Headers:  
 Content-Type : application/json  
